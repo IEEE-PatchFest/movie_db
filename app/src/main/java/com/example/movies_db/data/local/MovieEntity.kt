@@ -5,8 +5,14 @@ import androidx.room.PrimaryKey
 
 @Entity(tableName = "movies")
 data class MovieEntity(
-    @PrimaryKey val id: Int,
+    @PrimaryKey
+    val id: Int,
     val title: String,
-    val posterUrl: String,
-    val releaseDate: String
+    val posterPath: String?,
+    val overview: String,
+    val voteAverage: Double,
+    val genreIds: String,
+    val backdropPath: String?,
+    val isUpcoming: Boolean,
+    val releaseDate: String?
 )
